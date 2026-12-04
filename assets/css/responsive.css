@@ -256,12 +256,7 @@
   }
 
   .footer__top {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 24px;
-  }
-
-  .footer__mark {
-    display: none;
+    padding: 28px 0 30px;
   }
 
   .footer__grid {
@@ -346,7 +341,7 @@
   }
 
   .hero__role {
-    font-size: 0.5625rem;
+    font-size: 0.6875rem;
     margin-bottom: 10px;
   }
 
@@ -411,15 +406,7 @@
   }
 
   .archive__card--feature {
-    grid-template-columns: 1fr;
-  }
-
-  .archive__card--feature .archive__card-top,
-  .archive__card--feature .archive__card-title,
-  .archive__card--feature .archive__card-note,
-  .archive__card--feature .archive__contrib,
-  .archive__card--feature .archive__card-foot {
-    grid-column: 1;
+    grid-column: auto;
   }
 
   .card--tally,
@@ -602,11 +589,6 @@
 
   .footer__kicker {
     margin: 16px 0 22px;
-  }
-
-  .footer__email {
-    font-size: clamp(1.45rem, 7.4vw, 2.3rem);
-    letter-spacing: -0.045em;
   }
 
   .footer__bottom {
@@ -833,10 +815,6 @@
 
   .case__title {
     font-size: clamp(4rem, 23vw, 5.5rem);
-  }
-
-  .footer__email {
-    font-size: 1.3rem;
   }
 
   .case__meta {

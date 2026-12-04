@@ -342,7 +342,7 @@
   padding-top: 8px;
   border-top: 1px solid var(--line);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   transition: color 0.18s var(--ease);
@@ -474,7 +474,7 @@
   padding-top: 11px;
   border-top: 1px solid var(--card-line);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   line-height: 1.4;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -508,7 +508,7 @@
   padding-bottom: 12px;
   border-bottom: 1px solid var(--line);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
 }
@@ -597,21 +597,7 @@
 }
 
 .archive__card--feature {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-  gap: 10px 28px;
-}
-
-.archive__card--feature .archive__card-top,
-.archive__card--feature .archive__card-title {
-  grid-column: 1;
-}
-
-.archive__card--feature .archive__card-note,
-.archive__card--feature .archive__contrib,
-.archive__card--feature .archive__card-foot {
-  grid-column: 2;
+  grid-column: auto;
 }
 
 .archive__contrib {
@@ -727,7 +713,7 @@
   margin-top: 22px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   line-height: 1.6;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -771,7 +757,7 @@
 .discipline-list .num {
   color: var(--signal-text);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   line-height: 1.6;
   letter-spacing: 0.04em;
 }
@@ -950,7 +936,7 @@
 .cv-entry__period {
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   line-height: 1.6;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -1010,6 +996,18 @@
   font-size: 0.875rem;
 }
 
+.cv-skill-cat {
+  margin: 18px 0 8px;
+  color: var(--muted);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.cv-skill-cat:first-of-type {
+  margin-top: 0;
+}
+
 /* Contact */
 
 .contact {
@@ -1025,7 +1023,7 @@
   margin-bottom: 14px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1166,7 +1164,7 @@ a.contact__channel:hover {
   border-top: 1px solid var(--ink);
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   line-height: 1.5;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1196,7 +1194,7 @@ a.contact__channel:hover {
   margin-bottom: 10px;
   color: var(--muted);
   font-family: var(--font-mono);
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -1483,7 +1481,7 @@ a.contact__channel:hover {
 }
 
 .process__step .index {
-  font-size: 0.5625rem;
+  font-size: 0.6875rem;
 }
 
 .process__step h3 {
@@ -1800,4 +1798,27 @@ a.contact__channel:hover {
   .process__step + .process__step {
     border-top: 1px solid var(--line);
   }
+}
+
+
+/* --------------------------------------------------------------------------
+   Home about section
+   -------------------------------------------------------------------------- */
+
+.about-home {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  padding-top: clamp(20px, 3vw, 36px);
+}
+
+.about-home__text {
+  max-width: 42rem;
+}
+
+.about-home__text p {
+  margin: 0;
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  line-height: 1.75;
+  color: var(--ink-soft);
 }
